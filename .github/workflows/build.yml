@@ -27,7 +27,7 @@ jobs:
         run: |
           wget -qO- "https://yihui.org/tinytex/install-bin-unix.sh" | sh
           echo "$HOME/bin" >> "$GITHUB_PATH"
-          "$HOME/bin/tlmgr" install beamer translator microtype caption enumitem titlesec parskip fancyhdr xurl booktabs tex-gyre inconsolata lm amsfonts amscls natbib
+          "$HOME/bin/tlmgr" install beamer translator microtype caption enumitem titlesec parskip fancyhdr xurl booktabs tex-gyre inconsolata lm amsfonts amscls natbib upquote
 
       - name: Install Typst
         run: |
