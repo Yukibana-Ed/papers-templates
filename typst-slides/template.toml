@@ -1,0 +1,12 @@
+name = "Slides"
+description = "16:9 slides in plain Typst, no packages."
+category = "slides"
+format = "typst"
+engine = "typst"
+root = "slides.typ"
+licence = "0BSD"
+thumbnail = "thumbnail.png"
+
+[fields]
+title = { text = "The Title of the Talk" }
+authors = { text = "Your Name", join = ", " }

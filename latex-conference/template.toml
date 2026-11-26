@@ -1,0 +1,15 @@
+name = "Conference paper"
+description = "Two columns, Times, compact title block with affiliations."
+category = "paper"
+format = "latex"
+engine = "pdflatex"
+root = "main.tex"
+licence = "0BSD"
+thumbnail = "thumbnail.png"
+see-also = [
+  { name = "IEEE conference (IEEEtran)", url = "https://www.ieee.org/conferences/publishing/templates.html" },
+  { name = "ACM (acmart)", url = "https://www.acm.org/publications/proceedings-template" },
+]
+
+[fields]
+title = { text = "A Two-Column Conference Paper" }

@@ -1,0 +1,50 @@
+\documentclass[11pt,a4paper,twoside,openright]{report}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[inner=3cm,outer=2.5cm,top=2.5cm,bottom=3cm]{geometry}
+\usepackage{microtype}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage[hidelinks]{hyperref}
+
+\newtheorem{theorem}{Theorem}[chapter]
+\newtheorem{definition}[theorem]{Definition}
+
+\newcommand{\thesistitle}{The Title of the Thesis}
+\newcommand{\thesisauthor}{Your Name}
+
+\begin{document}
+
+\begin{titlepage}
+  \centering
+  \vspace*{3cm}
+  {\Huge\bfseries \thesistitle\par}
+  \vspace{2cm}
+  {\Large \thesisauthor\par}
+  \vfill
+  {\large A thesis submitted for the degree of\\ Master of Science\par}
+  \vspace{1cm}
+  {\large Department of Computer Science\\ Your University\par}
+  \vspace{1cm}
+  {\large \today\par}
+\end{titlepage}
+
+\pagenumbering{roman}
+\chapter*{Abstract}
+Summarise the question, the method and the findings in one page.
+
+\chapter*{Acknowledgements}
+Thank the people who helped.
+
+\tableofcontents
+
+\cleardoublepage
+\pagenumbering{arabic}
+\include{chapters/introduction}
+\include{chapters/background}
+\include{chapters/conclusion}
+
+\bibliographystyle{plain}
+\bibliography{references}
+\end{document}

@@ -1,0 +1,12 @@
+name = "Article"
+description = "Single column, abstract, sections, table, bibliography."
+category = "paper"
+format = "latex"
+engine = "pdflatex"
+root = "main.tex"
+licence = "0BSD"
+thumbnail = "thumbnail.png"
+
+[fields]
+title = { text = "The Title of Your Paper" }
+authors = { text = "First Author \\and Second Author", join = " \\and " }

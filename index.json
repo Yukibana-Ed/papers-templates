@@ -1,0 +1,185 @@
+{
+  "version": 1,
+  "templates": [
+    {
+      "id": "latex-article",
+      "fields": {
+        "title": {
+          "text": "The Title of Your Paper"
+        },
+        "authors": {
+          "text": "First Author \\and Second Author",
+          "join": " \\and "
+        }
+      },
+      "seeAlso": [],
+      "name": "Article",
+      "description": "Single column, abstract, sections, table, bibliography.",
+      "category": "paper",
+      "format": "latex",
+      "engine": "pdflatex",
+      "root": "main.tex",
+      "licence": "0BSD",
+      "thumbnail": "thumbnail.png",
+      "files": [
+        "main.tex",
+        "papers.toml",
+        "references.bib"
+      ]
+    },
+    {
+      "id": "latex-conference",
+      "fields": {
+        "title": {
+          "text": "A Two-Column Conference Paper"
+        }
+      },
+      "seeAlso": [
+        {
+          "name": "IEEE conference (IEEEtran)",
+          "url": "https://www.ieee.org/conferences/publishing/templates.html"
+        },
+        {
+          "name": "ACM (acmart)",
+          "url": "https://www.acm.org/publications/proceedings-template"
+        }
+      ],
+      "name": "Conference paper",
+      "description": "Two columns, Times, compact title block with affiliations.",
+      "category": "paper",
+      "format": "latex",
+      "engine": "pdflatex",
+      "root": "main.tex",
+      "licence": "0BSD",
+      "thumbnail": "thumbnail.png",
+      "files": [
+        "main.tex",
+        "papers.toml",
+        "references.bib"
+      ]
+    },
+    {
+      "id": "latex-cv",
+      "fields": {
+        "authors": {
+          "text": "Your Name",
+          "join": ", "
+        }
+      },
+      "seeAlso": [],
+      "name": "CV",
+      "description": "One-page curriculum vitae with dated entries.",
+      "category": "letter",
+      "format": "latex",
+      "engine": "pdflatex",
+      "root": "cv.tex",
+      "licence": "0BSD",
+      "thumbnail": "thumbnail.png",
+      "files": [
+        "cv.tex",
+        "papers.toml"
+      ]
+    },
+    {
+      "id": "latex-slides",
+      "fields": {
+        "title": {
+          "text": "The Title of the Talk"
+        },
+        "authors": {
+          "text": "Your Name",
+          "join": " \\and "
+        }
+      },
+      "seeAlso": [],
+      "name": "Slides (Beamer)",
+      "description": "16:9 Beamer talk with a title slide, bullets and a table.",
+      "category": "slides",
+      "format": "latex",
+      "engine": "pdflatex",
+      "root": "slides.tex",
+      "licence": "0BSD",
+      "thumbnail": "thumbnail.png",
+      "files": [
+        "papers.toml",
+        "slides.tex"
+      ]
+    },
+    {
+      "id": "latex-thesis",
+      "fields": {
+        "title": {
+          "text": "The Title of the Thesis"
+        },
+        "authors": {
+          "text": "Your Name",
+          "join": " and "
+        }
+      },
+      "seeAlso": [],
+      "name": "Thesis",
+      "description": "Report class, title page, front matter, a file per chapter.",
+      "category": "thesis",
+      "format": "latex",
+      "engine": "pdflatex",
+      "root": "thesis.tex",
+      "licence": "0BSD",
+      "thumbnail": "thumbnail.png",
+      "files": [
+        "chapters/background.tex",
+        "chapters/conclusion.tex",
+        "chapters/introduction.tex",
+        "papers.toml",
+        "references.bib",
+        "thesis.tex"
+      ]
+    },
+    {
+      "id": "typst-article",
+      "fields": {
+        "title": {
+          "text": "The Title of Your Paper"
+        }
+      },
+      "seeAlso": [],
+      "name": "Article",
+      "description": "Single column, abstract, numbered equations, bibliography.",
+      "category": "paper",
+      "format": "typst",
+      "engine": "typst",
+      "root": "main.typ",
+      "licence": "0BSD",
+      "thumbnail": "thumbnail.png",
+      "files": [
+        "main.typ",
+        "papers.toml",
+        "references.bib"
+      ]
+    },
+    {
+      "id": "typst-slides",
+      "fields": {
+        "title": {
+          "text": "The Title of the Talk"
+        },
+        "authors": {
+          "text": "Your Name",
+          "join": ", "
+        }
+      },
+      "seeAlso": [],
+      "name": "Slides",
+      "description": "16:9 slides in plain Typst, no packages.",
+      "category": "slides",
+      "format": "typst",
+      "engine": "typst",
+      "root": "slides.typ",
+      "licence": "0BSD",
+      "thumbnail": "thumbnail.png",
+      "files": [
+        "papers.toml",
+        "slides.typ"
+      ]
+    }
+  ]
+}

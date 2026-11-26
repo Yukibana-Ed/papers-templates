@@ -1,0 +1,11 @@
+name = "Article"
+description = "Single column, abstract, numbered equations, bibliography."
+category = "paper"
+format = "typst"
+engine = "typst"
+root = "main.typ"
+licence = "0BSD"
+thumbnail = "thumbnail.png"
+
+[fields]
+title = { text = "The Title of Your Paper" }

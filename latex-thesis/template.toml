@@ -1,0 +1,12 @@
+name = "Thesis"
+description = "Report class, title page, front matter, a file per chapter."
+category = "thesis"
+format = "latex"
+engine = "pdflatex"
+root = "thesis.tex"
+licence = "0BSD"
+thumbnail = "thumbnail.png"
+
+[fields]
+title = { text = "The Title of the Thesis" }
+authors = { text = "Your Name", join = " and " }

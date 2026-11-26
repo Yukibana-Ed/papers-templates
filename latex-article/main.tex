@@ -1,0 +1,57 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{microtype}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage[hidelinks]{hyperref}
+
+\title{The Title of Your Paper}
+\author{First Author \and Second Author}
+\date{\today}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+State the question, what you did, and what you found, in four or five sentences.
+A reader who stops here should know whether the rest is worth their time.
+\end{abstract}
+
+\section{Introduction}
+Say why the question matters and what is known already~\cite{knuth1984}.
+End with the contribution of this paper in one sentence.
+
+\section{Method}
+Describe what you did so that someone else could do it again.
+Equations are numbered when they are referred to:
+\begin{equation}
+  \label{eq:model}
+  y_i = \beta_0 + \beta_1 x_i + \varepsilon_i .
+\end{equation}
+
+\section{Results}
+Table~\ref{tab:results} summarises the results of the model in Equation~\eqref{eq:model}.
+
+\begin{table}[ht]
+  \centering
+  \begin{tabular}{lrr}
+    \toprule
+    Condition & Mean & SD \\
+    \midrule
+    Control   & 41.2 & 6.3 \\
+    Treatment & 19.4 & 4.1 \\
+    \bottomrule
+  \end{tabular}
+  \caption{Time to the first correct answer, in minutes.}
+  \label{tab:results}
+\end{table}
+
+\section{Discussion}
+Interpret the results, name the limits of the study, and say what comes next.
+
+\bibliographystyle{plain}
+\bibliography{references}
+\end{document}

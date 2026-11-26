@@ -1,0 +1,50 @@
+\documentclass[aspectratio=169,11pt]{beamer}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{booktabs}
+
+\usetheme{default}
+\usecolortheme{seahorse}
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{footline}[frame number]
+\setbeamerfont{frametitle}{series=\bfseries}
+
+\title{The Title of the Talk}
+\subtitle{A subtitle, if it helps}
+\author{Your Name}
+\institute{Your Institution}
+\date{\today}
+
+\begin{document}
+
+\begin{frame}
+  \titlepage
+\end{frame}
+
+\begin{frame}{The problem}
+  \begin{itemize}
+    \item One idea per slide.
+    \item Few words; the talk carries the rest.
+    \item<2-> Reveal points one at a time when it helps.
+  \end{itemize}
+\end{frame}
+
+\begin{frame}{Results}
+  \centering
+  \begin{tabular}{lrr}
+    \toprule
+    Method & Accuracy & Time \\
+    \midrule
+    Baseline & 0.81 & 12.4 s \\
+    Ours     & \textbf{0.89} & \textbf{3.1 s} \\
+    \bottomrule
+  \end{tabular}
+\end{frame}
+
+\begin{frame}{Take-away}
+  \begin{block}{In one sentence}
+    What should the audience remember tomorrow?
+  \end{block}
+\end{frame}
+
+\end{document}

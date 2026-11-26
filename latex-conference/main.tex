@@ -1,0 +1,78 @@
+\documentclass[10pt,twocolumn,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{tgtermes}
+\usepackage[varqu]{zi4}
+\usepackage[margin=0.75in,columnsep=0.25in]{geometry}
+\usepackage{microtype}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage[hidelinks]{hyperref}
+\usepackage{titlesec}
+\titleformat{\section}{\normalfont\large\bfseries}{\thesection}{0.6em}{}
+\titleformat{\subsection}{\normalfont\normalsize\bfseries}{\thesubsection}{0.6em}{}
+
+\title{\bfseries A Two-Column Conference Paper}
+\author{
+  First Author\\ \small University One\\ \small\texttt{first@example.org}
+  \and
+  Second Author\\ \small University Two\\ \small\texttt{second@example.org}
+}
+\date{}
+
+\begin{document}
+\twocolumn[
+  \maketitle
+  \begin{center}
+    \begin{minipage}{0.86\textwidth}
+      \small\textbf{Abstract.}
+      State the problem, the approach and the main result. Conference reviewers read many abstracts in an afternoon:
+      put the result first and the numbers in.
+      \par\smallskip\textbf{Keywords:} first keyword, second keyword, third keyword
+    \end{minipage}
+  \end{center}
+  \vspace{1.5em}
+]
+
+\section{Introduction}
+Motivate the problem in one paragraph and state the contributions as a short list:
+\begin{itemize}
+  \item the first contribution;
+  \item the second contribution;
+  \item an evaluation on real data.
+\end{itemize}
+
+\section{Related Work}
+Place the work among earlier approaches~\cite{lamport1994}.
+
+\section{Approach}
+\subsection{Overview}
+Describe the approach at a level a reviewer can check.
+
+\subsection{Details}
+Give the details that make it work:
+\begin{equation}
+  \mathcal{L}(\theta) = \sum_{i=1}^{n} \ell\bigl(f_\theta(x_i), y_i\bigr) + \lambda \lVert \theta \rVert_2^2 .
+\end{equation}
+
+\section{Evaluation}
+\begin{table}[t]
+  \centering\small
+  \begin{tabular}{lcc}
+    \toprule
+    Method & Accuracy & Time (s) \\
+    \midrule
+    Baseline & 0.81 & 12.4 \\
+    Ours     & \textbf{0.89} & \textbf{3.1} \\
+    \bottomrule
+  \end{tabular}
+  \caption{Results on the test set.}
+\end{table}
+Report what was measured and how, then what it shows.
+
+\section{Conclusion}
+Summarise the result and its limits in a few sentences.
+
+\bibliographystyle{plain}
+\bibliography{references}
+\end{document}

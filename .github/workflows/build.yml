@@ -1,0 +1,56 @@
+# Builds every template on each change and nightly (a TeX Live or Typst update can break one), checks index.json, and
+# on main commits the thumbnails when page 1 changed.
+name: Build
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  schedule:
+    - cron: '17 3 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+
+      - name: Install TinyTeX and the packages the templates use
+        run: |
+          wget -qO- "https://yihui.org/tinytex/install-bin-unix.sh" | sh
+          echo "$HOME/bin" >> "$GITHUB_PATH"
+          "$HOME/bin/tlmgr" install beamer translator microtype caption enumitem titlesec parskip fancyhdr xurl booktabs tex-gyre inconsolata lm amsfonts amscls natbib
+
+      - name: Install Typst
+        run: |
+          curl -sSL https://github.com/typst/typst/releases/download/v0.14.2/typst-x86_64-unknown-linux-musl.tar.xz | tar -xJ
+          echo "$PWD/typst-x86_64-unknown-linux-musl" >> "$GITHUB_PATH"
+
+      - name: Install PyMuPDF
+        run: pip install --user pymupdf
+
+      - name: Index is up to date
+        run: node scripts/index.mjs --check
+
+      - name: Build every template
+        env:
+          PYTHON: python3
+        run: node scripts/build.mjs .
+
+      - name: Commit changed thumbnails
+        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+        run: |
+          if git diff --quiet -- '*/thumbnail.png'; then exit 0; fi
+          git config user.name github-actions[bot]
+          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git add '*/thumbnail.png'
+          git commit -m "Update thumbnails"
+          git push

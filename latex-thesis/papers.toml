@@ -1,0 +1,8 @@
+[environment]
+kind = "managed"
+texlive = "2026"
+
+[[document]]
+root = "thesis.tex"
+engine = "pdflatex"
+bibliography = "bibtex"

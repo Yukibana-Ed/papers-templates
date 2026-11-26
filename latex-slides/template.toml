@@ -1,0 +1,12 @@
+name = "Slides (Beamer)"
+description = "16:9 Beamer talk with a title slide, bullets and a table."
+category = "slides"
+format = "latex"
+engine = "pdflatex"
+root = "slides.tex"
+licence = "0BSD"
+thumbnail = "thumbnail.png"
+
+[fields]
+title = { text = "The Title of the Talk" }
+authors = { text = "Your Name", join = " \\and " }

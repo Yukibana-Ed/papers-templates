@@ -1,0 +1,49 @@
+\documentclass[10.5pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{tgheros}
+\renewcommand{\familydefault}{\sfdefault}
+\usepackage[margin=2cm]{geometry}
+\usepackage{microtype}
+\usepackage{xcolor}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+
+\definecolor{accent}{HTML}{1F6F5C}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\titleformat{\section}{\large\bfseries\color{accent}}{}{0pt}{}[\vspace{-0.6em}\rule{\linewidth}{0.4pt}]
+\titlespacing*{\section}{0pt}{1.2em}{0.6em}
+\setlist[itemize]{leftmargin=1.2em, itemsep=0.2em, topsep=0.2em}
+
+% An entry: dates on the left, what and where on the right.
+\newcommand{\entry}[4]{%
+  \begin{minipage}[t]{0.18\linewidth}\small\color{gray}#1\end{minipage}%
+  \begin{minipage}[t]{0.82\linewidth}\textbf{#2}\hfill{\small #3}\\[0.1em]#4\end{minipage}\par\medskip}
+
+\begin{document}
+
+{\Huge\bfseries Your Name}\par\smallskip
+{\large Researcher in a field}\par\medskip
+{\small you@example.org \quad · \quad +00 000 000 000 \quad · \quad \href{https://example.org}{example.org}}
+
+\section{Education}
+\entry{2020--2024}{PhD in Computer Science}{Some University}{Thesis on a topic, advised by a professor.}
+\entry{2018--2020}{MSc in Computer Science}{Another University}{Graduated with distinction.}
+
+\section{Experience}
+\entry{2024--now}{Research Scientist}{A Lab}{%
+  \begin{itemize}
+    \item Led a project that achieved a measurable result.
+    \item Published three papers at good venues.
+  \end{itemize}}
+
+\section{Publications}
+\entry{2024}{A Paper Title}{Venue 2024}{With Co-Author and Another Co-Author.}
+\entry{2023}{Another Paper Title}{Venue 2023}{With Co-Author.}
+
+\section{Skills}
+\entry{}{Languages}{}{English (fluent), German (good).}
+\entry{}{Tools}{}{Python, Rust, \LaTeX, Typst.}
+
+\end{document}

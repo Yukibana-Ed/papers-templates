@@ -1,0 +1,11 @@
+name = "CV"
+description = "One-page curriculum vitae with dated entries."
+category = "letter"
+format = "latex"
+engine = "pdflatex"
+root = "cv.tex"
+licence = "0BSD"
+thumbnail = "thumbnail.png"
+
+[fields]
+authors = { text = "Your Name", join = ", " }
